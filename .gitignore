@@ -9,4 +9,5 @@ build/
 coverage/
 __pycache__/
 *.py[cod]
+.blocklayer/
 .DS_Store

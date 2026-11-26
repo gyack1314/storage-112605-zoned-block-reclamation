@@ -1,0 +1,8 @@
+{
+  "block_size": 128,
+  "zones": [
+    {"zone": "data", "capacity": 8, "generation": 1, "next": 0},
+    {"zone": "data2", "capacity": 8, "generation": 1, "next": 0},
+    {"zone": "spare", "capacity": 8, "generation": 1, "next": 0, "reserve": true}
+  ]
+}
