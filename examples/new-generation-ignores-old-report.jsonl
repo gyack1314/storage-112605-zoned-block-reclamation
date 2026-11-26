@@ -1,0 +1,13 @@
+{"at":0,"kind":"zone","record":{"zone":"data","capacity":3,"generation":1,"next":0}}
+{"at":0,"kind":"zone","record":{"zone":"spare","capacity":3,"generation":1,"next":0,"reserve":true}}
+{"at":1,"kind":"write","record":{"id":"a","block":0,"text":"on","expected":0}}
+{"at":2,"kind":"media","record":{"id":"a","zone":"data","generation":1,"offset":0,"state":"stored","text":"on"}}
+{"at":3,"kind":"read","record":{"reader":"r","block":0}}
+{"at":4,"kind":"collect","record":{"id":"c","from":"data","target":"spare"}}
+{"at":5,"kind":"moved","record":{"id":"c","block":0,"version":1,"zone":"spare","generation":1,"offset":0,"text":"on"}}
+{"at":6,"kind":"reset","record":{"zone":"data"}}
+{"at":7,"kind":"end_read","record":{"reader":"r"}}
+{"at":8,"kind":"reset","record":{"zone":"data"}}
+{"at":9,"kind":"reset_ack","record":{"zone":"data","generation":2,"next":0}}
+{"at":10,"kind":"media","record":{"id":"a","zone":"data","generation":1,"offset":0,"state":"stored","text":"on"}}
+{"at":11,"kind":"inspect","record":{"zone":"data"}}

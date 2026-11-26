@@ -1,0 +1,13 @@
+[
+  "collect",
+  "end_read",
+  "inspect",
+  "media",
+  "moved",
+  "read",
+  "reset",
+  "reset_ack",
+  "restart",
+  "write",
+  "zone"
+]
